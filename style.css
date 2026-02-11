@@ -1,9 +1,11 @@
 body {
     margin: 0;
-    font-family: 'Comic Sans MS', cursive;
+    font-family: 'Poppins', sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
     background: linear-gradient(135deg, #ff0844, #ffb199);
     text-align: center;
-    color: white;
+    color: #ffffff;
+text-shadow: 0 2px 4px rgba(0,0,0,0.3);
     overflow-x: hidden;
 }
 
@@ -52,4 +54,29 @@ button:hover {
 @keyframes floatUp {
     0% { transform: translateY(0); opacity: 1; }
     100% { transform: translateY(-100vh); opacity: 0; }
+}
+/* Improve readability on phones */
+@media (max-width: 600px) {
+
+    body {
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .card {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 14px 20px;
+    }
 }
