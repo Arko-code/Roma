@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef);
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+h1 {
+    padding-top: 60px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 20px;
+    width: 85%;
+    max-width: 450px;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4f81;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4f81;
+    color: white;
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
